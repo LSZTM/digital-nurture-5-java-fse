@@ -1,0 +1,5 @@
+-- Difference: JPA is a specification, Hibernate is an ORM implementation, Spring Data JPA simplifies repository code.
+-- Repository style methods for mandatory hands-on:
+-- List<Country> findByNameContaining(String name);
+-- Optional<Country> findByCode(String code);
+-- Country save(Country country);
